@@ -3,8 +3,7 @@ const functions = require("firebase-functions");
 const express = require("express");
 const cors = require("cors");
 const stripe = require("stripe")(
-    "sk_test_51RlNzBIk6tqYl2HQoDOK1ES7jSBN2NmdyzM21zGjyE7PDdXmUu7xRRbCfQJWzB9" +
-    "lwvAEj4f0sNMmTRJGkuCw0ERl00fOYeVOiG",
+    process.env.STRIPE_SECRET_KEY
 );
 
 
